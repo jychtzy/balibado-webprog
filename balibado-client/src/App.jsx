@@ -9,7 +9,14 @@ function App() {
       <p>
         Name: A-j Balibado <br />
         Email: ajbalibado123@gmail.com <br />
-        Other Personal Info: INF232
+        Other Personal Info: {" "}
+        <a 
+          href='https://github.com/jychtzy'
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          GitHub Profile
+        </a>
       </p>
       </header>
     </div>
